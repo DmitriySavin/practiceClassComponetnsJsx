@@ -19,7 +19,7 @@ export class Sticker extends Component {
         }}
       >
         <img src={img} alt={label} />
-        {this.state.isOpen && <p>{this.props.sticker.label}</p>}
+        {this.state.isOpen && <p>{label}</p>}
       </div>
     );
   }
